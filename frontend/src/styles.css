@@ -1,0 +1,46 @@
+* { box-sizing: border-box; font-family: "Inter", sans-serif; }
+body { margin: 0; background: #f5f7fb; }
+
+.layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 16px;
+    padding: 16px;
+    min-height: 100vh;
+}
+
+.card {
+    background: white;
+    border: 1px solid #dfe3ea;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.field { margin-bottom: 10px; display: flex; flex-direction: column; gap: 6px; }
+label { font-size: 13px; color: #374151; font-weight: 600; }
+input, textarea {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 8px;
+    font-size: 14px;
+    background: #fafafa;
+}
+textarea { min-height: 56px; }
+
+.chat { display: flex; flex-direction: column; height: calc(100vh - 32px); }
+.chat-box { flex: 1; overflow-y: auto; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px; margin-bottom: 10px; }
+.bubble { padding: 8px 10px; border-radius: 10px; margin-bottom: 8px; font-size: 14px; }
+.bubble.user { background: #e8f0ff; align-self: flex-end; }
+.bubble.assistant { background: #f3f4f6; align-self: flex-start; }
+
+.chat-input-row { display: flex; gap: 8px; }
+.chat-input-row input { flex: 1; background: #fff; }
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 0 14px;
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
